@@ -107,6 +107,21 @@ ow_spec <- data.frame(
   stringsAsFactors = FALSE
 )
 
+# ---- Extended decision-analysis settings (v2) -------------------------------
+# Illustrative decision context used by the value-of-information (VOI) and
+# budget-impact (BIA) modules. Change these to match a real programme.
+voi_settings <- list(
+  eligible_per_year = 100000,   # eligible adults entering the decision each year
+  horizon_years     = 5,        # years over which the decision has value
+  discount_rate     = 0.03      # annual discount rate for population EVPI
+)
+
+bia_settings <- list(
+  eligible_population = 100000, # size of the eligible population
+  years               = 5,      # budget-impact horizon (years)
+  uptake              = c(0.10, 0.25, 0.40, 0.50, 0.50)  # annual uptake ramp
+)
+
 # ---- Helpers: draw parameters from distributions -----------------------------
 beta_moments <- function(mean, sd) {
   if (any(sd <= 0) || any(mean <= 0) || any(mean >= 1)) stop("Beta moments need 0 < mean < 1 and sd > 0")

@@ -21,6 +21,10 @@ wtp_grid <- seq(0, 200000, by = 2500)
 # ---- 1. Draw parameters and run the model ------------------------------------
 draws <- draw_psa_sample(psa_spec, n_sim)
 
+# Store the parameter draws (used by the VOI and budget-impact modules)
+draws_df <- data.frame(sim = seq_len(n_sim), as.data.frame(draws), check.names = FALSE)
+write.csv(draws_df, "outputs/tables/psa_draws.csv", row.names = FALSE)
+
 psa_mat <- matrix(NA_real_, nrow = n_sim, ncol = 7,
                   dimnames = list(NULL, c("cost_uc", "qaly_uc", "cost_sc", "qaly_sc",
                                           "inc_cost", "inc_qaly", "icer")))
@@ -46,7 +50,7 @@ psa_df <- psa_df[, c("sim", "cost_uc", "qaly_uc", "cost_sc", "qaly_sc",
 
 psa_out <- psa_df
 num_cols <- setdiff(names(psa_out), "sim")
-psa_out[num_cols] <- lapply(psa_out[num_cols], round, 3)
+psa_out[num_cols] <- lapply(psa_out[num_cols], round, 6)
 write.csv(psa_out, "outputs/tables/psa_results.csv", row.names = FALSE)
 
 # ---- 2. PSA summary ----------------------------------------------------------

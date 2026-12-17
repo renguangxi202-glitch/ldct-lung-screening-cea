@@ -1,0 +1,4 @@
+"wtp","base_c_ldct","breakeven_c_ldct","headroom_usd","headroom_pct","note"
+50000,200,70.1348407936146,-129.865159206385,-64.9325796031927,"LDCT cost at which incremental NMB = 0"
+1e+05,200,270.757638825359,70.7576388253588,35.3788194126794,"LDCT cost at which incremental NMB = 0"
+150000,200,471.380436857103,271.380436857103,135.690218428552,"LDCT cost at which incremental NMB = 0"

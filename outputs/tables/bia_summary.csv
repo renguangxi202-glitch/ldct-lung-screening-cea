@@ -1,0 +1,13 @@
+"metric","value"
+"eligible_population",1e+05
+"horizon_years",5
+"total_net_budget_impact",32485877.2063669
+"total_screening_and_workup",36881857.6283413
+"total_cancer_care_offset",-4395980.42197441
+"peak_annual_net_budget_impact",10099634.7840311
+"peak_year",5
+"psa_mean_5y_net",32295856.8727502
+"psa_median_5y_net",32367307.5830186
+"psa_95_lower_5y_net",12608972.3871894
+"psa_95_upper_5y_net",51967960.711534
+"psa_prob_net_positive_5y",0.998

@@ -1,0 +1,18 @@
+"parameter","label","group","evppi_per_person","evppi_per_person_bins","evppi_population","share_of_evpi"
+"p_inc_total","Lung-cancer incidence","Natural history",38.6759229692915,33.9658256475,18243813.4465662,0.128433455629786
+"stage_local_screen","Localised share, screening","Natural history",31.5414954757143,35.2733249375,14878433.7930743,0.104741734615971
+"c_local","Cost: localised (annual)","Costs",18.4970654119925,26.5652738325,8725247.77115887,0.0614243138233221
+"u_local","Utility: localised","Utilities",16.8960591149588,15.558140603,7970037.34649618,0.0561077562488243
+"c_ldct","Cost: LDCT screen","Costs",10.9168306682783,4.18041973150002,5149576.45090868,0.0362521739523957
+"stage_local_usual","Localised share, usual care","Natural history",10.2782105191638,10.217921553,4848333.04236965,0.0341314697444909
+"p_prog","Progression, localised -> advanced","Natural history",7.80602078351535,2.56387061800001,3682176.81702248,0.0259219211068559
+"p_die_local","Case fatality, localised","Natural history",2.10773111121421,0,994237.505826226,0.00699926903791249
+"fp_rate","False-positive rate","Screening performance",0.189319079181246,0,89303.6726027384,0.000628683213977918
+"u_well","Utility: well","Utilities",3.5242919693701e-12,0,1.66244320197531e-06,1.1703327587913e-14
+"p_die_adv","Case fatality, advanced","Natural history",3.29691829392686e-12,0,1.55518880184787e-06,1.09482741951444e-14
+"p_other_death","Other-cause mortality","Natural history",2.95585778076202e-12,0,1.39430720165671e-06,9.81569410599155e-15
+"c_adv","Cost: advanced (annual)","Costs",2.50111042987555e-12,0,1.17979840140183e-06,8.30558732045438e-15
+"c_fp_workup","Cost: false-positive work-up","Costs",2.27373675443232e-12,0,1.07254400127439e-06,7.5505339276858e-15
+"adherence","Screening adherence","Screening performance",1.81898940354586e-12,0,8.58035201019515e-07,6.04042714214864e-15
+"u_fp_disutil","Disutility: false positive","Utilities",1.81898940354586e-12,0,8.58035201019515e-07,6.04042714214864e-15
+"u_adv","Utility: advanced","Utilities",1.25055521493778e-12,0,5.89899200700916e-07,4.15279366022719e-15
